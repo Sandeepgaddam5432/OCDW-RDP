@@ -1,0 +1,20 @@
+{
+  "_comment": "Copy to %APPDATA%\\Claude\\claude_desktop_config.json (Windows) or ~/Library/Application Support/Claude/claude_desktop_config.json (macOS). Never commit the real file - it is git-ignored.",
+
+  "mcpServers": {
+    "omniroute": {
+      "command": "cmd",
+      "args": ["/c", "omniroute", "--mcp"]
+    },
+
+    "_omniroute_macos_linux_variant": {
+      "command": "omniroute",
+      "args": ["--mcp"]
+    },
+
+    "_omniroute_full_path_fallback": {
+      "command": "C:\\Users\\<YOUR-USERNAME>\\AppData\\Roaming\\npm\\omniroute.cmd",
+      "args": ["--mcp"]
+    }
+  }
+}

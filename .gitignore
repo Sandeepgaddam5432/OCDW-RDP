@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+claude_desktop_config.json
+
+# node
+node_modules/
+npm-debug.log*
+
+# omniroute local state
+.omniroute/
+data/
+logs/
+*.log
+
+# os / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
